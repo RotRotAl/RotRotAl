@@ -12,4 +12,4 @@
 💡 Always learning and exploring new technologies to solve real-world problems.
 
 # My Coding Statstics:
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=RotRotAl) 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=RotRotAl&layout=pie&langs_count=10&theme=vue)](https://github-stats-extended.vercel.app/api/top-langs?username=RotRotAl&layout=pie&langs_count=10&theme=vue)
