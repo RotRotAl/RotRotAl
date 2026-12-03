@@ -16,4 +16,4 @@ Data & Backend Engineer with 3 years of hands-on experience building data infras
 - [LinkedIn](https://www.linkedin.com/in/rotem-albukrek-6381b5296)
 
 # My Coding Statstics:
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=RotRotAl&layout=pie&langs_count=10&theme=vue)](https://github-stats-extended.vercel.app/api/top-langs?username=RotRotAl&layout=pie&langs_count=10&theme=vue)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=RotRotAl&layout=pie&langs_count=10&theme=vue&hide=html,css&v=2)](https://github-stats-extended.vercel.app/api/top-langs?username=RotRotAl&layout=pie&langs_count=10&theme=vue&hide=html,css&v=2)
